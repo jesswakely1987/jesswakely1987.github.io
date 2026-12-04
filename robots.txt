@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /mentorship-payment.html
+
+Sitemap: https://www.jesswakely.com/sitemap.xml
