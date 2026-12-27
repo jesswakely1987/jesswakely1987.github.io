@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethics &amp; Important Information | Jess Wakely</title>
+<meta name="description" content="How I work, what this work is and is not, and the practical terms of working with me.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --cream:#f8f8f5;
+  --cream-dark:#f1f0ea;
+  --ink:#2e2e2c;
+  --ink-mid:#55554f;
+  --ink-soft:#7a7a72;
+  --gold:#c9a84c;
+  --gold-pale:#e8dcb8;
+  --green:#3d6b45;
+  --green-deep:#2b4c31;
+  --line:rgba(46,46,44,.12);
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans);
+  background:var(--cream);
+  color:var(--ink);
+  font-size:17px;
+  line-height:1.75;
+  font-weight:300;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 28px}
+.narrow{max-width:660px;margin:0 auto}
+
+/* ---------- nav ---------- */
+nav{
+  position:sticky;top:0;z-index:60;
+  background:rgba(248,248,245,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav-logo{
+  font-family:var(--serif);font-size:19px;font-weight:400;
+  letter-spacing:.22em;text-transform:uppercase;
+  color:var(--ink);text-decoration:none;
+}
+.nav-links{list-style:none;display:flex;align-items:center;gap:34px}
+.nav-links a{
+  font-size:10.5px;letter-spacing:.21em;text-transform:uppercase;
+  font-weight:500;color:var(--ink-mid);text-decoration:none;
+  transition:color .25s;
+}
+.nav-links a:hover{color:var(--gold)}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;padding:8px;flex-direction:column;gap:5px}
+.nav-toggle span{display:block;width:22px;height:1.4px;background:var(--ink)}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-block;
+  font-family:var(--sans);
+  font-size:10.5px;font-weight:500;
+  letter-spacing:.22em;text-transform:uppercase;
+  color:#fff!important;background:var(--green);
+  padding:16px 44px;border-radius:100px;
+  text-decoration:none;border:0;cursor:pointer;
+  transition:background .3s,transform .3s;
+}
+.btn:hover{background:var(--green-deep);transform:translateY(-1px)}
+.btn-quiet{
+  background:transparent;color:var(--green)!important;
+  border:1px solid rgba(61,107,69,.35);
+}
+.btn-quiet:hover{background:rgba(61,107,69,.06);color:var(--green-deep)!important}
+.btn-gold{background:var(--gold)}
+.btn-gold:hover{background:#b8963c}
+
+/* ---------- type ---------- */
+.eyebrow{
+  font-size:10px;letter-spacing:.28em;text-transform:uppercase;
+  font-weight:500;color:var(--gold);
+}
+h1{
+  font-family:var(--serif);font-weight:300;
+  font-size:clamp(2.5rem,6.2vw,3.9rem);
+  line-height:1.1;letter-spacing:-.005em;
+}
+h2{
+  font-family:var(--serif);font-weight:300;
+  font-size:clamp(1.9rem,4.2vw,2.7rem);
+  line-height:1.2;
+}
+h3{
+  font-family:var(--serif);font-weight:400;
+  font-size:1.5rem;line-height:1.3;
+}
+.lede{
+  font-family:var(--serif);
+  font-size:clamp(1.25rem,2.6vw,1.6rem);
+  line-height:1.5;font-weight:300;color:var(--ink-mid);
+  font-style:italic;
+}
+p+p{margin-top:1.3em}
+.soft{color:var(--ink-mid)}
+em{font-style:italic}
+strong{font-weight:500;color:var(--ink)}
+
+/* ---------- sections ---------- */
+.fx-sec{padding:92px 0}
+.fx-sec.tight{padding:64px 0}
+.tinted{background:var(--cream-dark)}
+.rule{
+  width:46px;height:1px;background:var(--gold);
+  margin:34px auto;opacity:.6;
+}
+.rule.left{margin-left:0}
+
+/* ---------- hero ---------- */
+.hero{padding:100px 0 78px;text-align:center;position:relative;overflow:hidden}
+.hero .glyph{
+  position:absolute;top:-70px;left:50%;transform:translateX(-50%);
+  width:420px;height:420px;opacity:.13;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2}
+.hero h1{margin:22px 0 26px}
+.hero .lede{max-width:580px;margin:0 auto}
+.hero-meta{
+  margin-top:36px;font-size:10.5px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--ink-soft);font-weight:500;
+}
+
+/* ---------- recognition ---------- */
+.recog p{font-size:18px}
+.recog .pull{
+  font-family:var(--serif);font-style:italic;
+  font-size:clamp(1.4rem,3vw,1.85rem);
+  line-height:1.45;color:var(--green-deep);
+  text-align:center;margin:48px 0;
+}
+
+/* ---------- inside list ---------- */
+.inside{list-style:none;margin-top:30px}
+.inside li{
+  padding:17px 0 17px 32px;position:relative;
+  border-bottom:1px solid var(--line);
+  font-size:16.5px;color:var(--ink-mid);
+}
+.inside li:last-child{border-bottom:0}
+.inside li::before{
+  content:"";position:absolute;left:4px;top:28px;
+  width:7px;height:7px;border:1px solid var(--gold);
+  transform:rotate(45deg);
+}
+
+/* ---------- the two ways ---------- */
+.ways{
+  display:grid;grid-template-columns:1fr 1.12fr;
+  gap:26px;align-items:start;margin-top:52px;
+}
+.card{
+  background:#fff;border:1px solid var(--line);
+  border-radius:3px;padding:42px 36px;
+  display:flex;flex-direction:column;height:100%;
+}
+.card.feature{
+  background:var(--green-deep);border-color:var(--green-deep);
+  color:var(--cream);position:relative;
+}
+.card.feature h3,.card.feature .price{color:var(--cream)}
+.card.feature .card-sub,.card.feature .card-list li{color:rgba(248,248,245,.78)}
+.card.feature .card-list li{border-bottom-color:rgba(248,248,245,.14)}
+.card.feature .card-list li::before{border-color:var(--gold-pale)}
+.card.feature .eyebrow{color:var(--gold-pale)}
+.badge{
+  position:absolute;top:-12px;left:36px;
+  background:var(--gold);color:#fff;
+  font-size:9px;letter-spacing:.24em;text-transform:uppercase;
+  font-weight:600;padding:6px 16px;border-radius:100px;
+}
+.card h3{margin:14px 0 8px}
+.card-sub{font-size:15.5px;color:var(--ink-soft);line-height:1.6}
+.card-list{list-style:none;margin:26px 0 30px}
+.card-list li{
+  font-size:15px;padding:12px 0 12px 26px;position:relative;
+  border-bottom:1px solid var(--line);color:var(--ink-mid);
+}
+.card-list li:last-child{border-bottom:0}
+.card-list li::before{
+  content:"";position:absolute;left:2px;top:21px;
+  width:6px;height:6px;border:1px solid var(--gold);transform:rotate(45deg);
+}
+.price{
+  font-family:var(--serif);font-size:2.9rem;font-weight:300;
+  line-height:1;margin-top:auto;
+}
+.price-note{
+  font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ink-soft);font-weight:500;margin:10px 0 24px;
+}
+.card.feature .price-note{color:rgba(248,248,245,.6)}
+.card .btn{align-self:flex-start}
+
+.maths{
+  margin-top:48px;padding:34px 36px;
+  border-left:2px solid var(--gold);
+  background:rgba(201,168,76,.06);
+}
+.maths p{font-size:16.5px;color:var(--ink-mid)}
+.maths p:first-child{margin-top:0}
+
+/* ---------- session steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:50px}
+.step-num{
+  font-family:var(--serif);font-size:2.4rem;font-weight:300;
+  color:var(--gold);line-height:1;
+}
+.step h3{margin:14px 0 10px;font-size:1.3rem}
+.step p{font-size:15.5px;color:var(--ink-mid);line-height:1.7}
+
+/* ---------- testimonials ---------- */
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;margin-top:48px}
+.quote{
+  background:#fff;border:1px solid var(--line);
+  padding:34px 32px;border-radius:3px;
+}
+.quote p{
+  font-family:var(--serif);font-style:italic;
+  font-size:1.18rem;line-height:1.55;color:var(--ink);
+}
+.quote cite{
+  display:block;margin-top:20px;font-style:normal;
+  font-size:10px;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--gold);font-weight:600;
+}
+
+/* ---------- permission ---------- */
+.permission{text-align:center}
+.permission ul{list-style:none;margin:40px auto 0;max-width:560px}
+.permission li{
+  font-family:var(--serif);font-size:1.3rem;font-weight:300;
+  color:var(--ink-mid);padding:15px 0;border-bottom:1px solid var(--line);
+}
+.permission li:last-child{border-bottom:0}
+
+/* ---------- close ---------- */
+.close{text-align:center;background:var(--cream-dark)}
+.close .lede{max-width:540px;margin:26px auto 0}
+.close-actions{
+  margin-top:44px;display:flex;gap:16px;
+  justify-content:center;flex-wrap:wrap;
+}
+.sig{
+  font-family:var(--serif);font-style:italic;
+  font-size:1.5rem;color:var(--green-deep);margin-top:46px;
+}
+
+/* ---------- footer ---------- */
+footer{
+  border-top:1px solid var(--line);padding:46px 0;
+  background:var(--cream);
+}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
+.f-logo{
+  font-family:var(--serif);font-size:16px;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--ink);
+}
+.f-mid{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);font-weight:500}
+.f-right{display:flex;gap:28px}
+.f-right a{
+  font-size:10px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--ink-mid);text-decoration:none;font-weight:500;
+}
+.f-right a:hover{color:var(--gold)}
+
+
+/* ---------- meet jess ---------- */
+.me{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:center}
+.me-photo{position:relative}
+.me-photo img{width:100%;height:auto;display:block;border-radius:3px}
+.me-photo::after{
+  content:"";position:absolute;inset:14px -14px -14px 14px;
+  border:1px solid var(--gold);opacity:.4;z-index:-1;border-radius:3px;
+}
+.me p{font-size:17px}
+.me .sig-name{
+  font-family:var(--serif);font-style:italic;font-size:1.35rem;
+  color:var(--green-deep);margin-top:22px;
+}
+
+/* ---------- what happens next ---------- */
+.next{counter-reset:nx;list-style:none;margin-top:44px}
+.next li{
+  position:relative;padding:0 0 30px 62px;
+  border-left:1px solid var(--line);margin-left:16px;
+}
+.next li:last-child{border-left-color:transparent;padding-bottom:0}
+.next li::before{
+  counter-increment:nx;content:counter(nx);
+  position:absolute;left:-17px;top:-2px;
+  width:34px;height:34px;border-radius:50%;
+  background:var(--cream);border:1px solid var(--gold);
+  color:var(--gold);font-family:var(--serif);font-size:16px;
+  display:flex;align-items:center;justify-content:center;
+}
+.next h3{font-size:1.25rem;margin-bottom:6px}
+.next p{font-size:16px;color:var(--ink-mid)}
+
+/* ---------- videos ---------- */
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px}
+.vid{background:#fff;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.vid video{width:100%;display:block;background:#1a1a18}
+.vid-cap{padding:18px 22px}
+.vid-cap strong{
+  display:block;font-family:var(--serif);font-size:1.3rem;
+  font-weight:400;color:var(--ink);
+}
+.vid-cap span{
+  font-size:10px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--ink-soft);font-weight:500;
+}
+
+/* ---------- responsive ---------- */
+@media(max-width:860px){
+  .wrap{padding:0 22px}
+  h1{font-size:clamp(2.05rem,8.4vw,2.9rem)}
+  h2{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+  .me-photo::after{inset:10px -8px -8px 10px}
+  .next li{padding-left:50px;margin-left:14px}
+  .next li::before{width:30px;height:30px;left:-15px}
+  .lede{font-size:clamp(1.15rem,4.6vw,1.45rem)}
+  .quote p{font-size:1.08rem}
+  .permission li{font-size:1.15rem}
+  .price{font-size:2.5rem}
+  .btn{padding:15px 32px;letter-spacing:.18em}
+  .close-actions .btn{width:100%;text-align:center}
+  .badge{left:24px}
+  .legal .toc{padding:22px 20px}
+  footer .wrap{flex-direction:column;align-items:flex-start;gap:16px}
+  .f-right{flex-wrap:wrap;gap:18px}
+
+  .nav-toggle{display:flex}
+  .nav-links{
+    display:none;position:absolute;top:74px;left:0;right:0;
+    flex-direction:column;gap:0;background:var(--cream);
+    border-bottom:1px solid var(--line);padding:14px 0 24px;
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{width:100%;text-align:center;padding:13px 0}
+  .ways,.steps,.quotes,.videos{grid-template-columns:1fr}
+  .me{grid-template-columns:1fr;gap:34px}
+  .me-photo{max-width:320px;margin:0 auto}
+  .fx-sec{padding:68px 0}
+  .hero{padding:72px 0 58px}
+  .hero .glyph{width:300px;height:300px;top:-40px}
+  .card{padding:36px 28px}
+  .maths{padding:28px 24px}
+}
+
+.legal h2{margin:0 0 6px}
+.legal h3{font-size:1.3rem;margin:34px 0 8px;color:var(--green-deep)}
+.legal p{font-size:16.5px}
+.legal .updated{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-soft);font-weight:500;margin-top:10px}
+.legal ul{list-style:none;margin:14px 0}
+.legal ul li{position:relative;padding:9px 0 9px 26px;font-size:16px;color:var(--ink-mid)}
+.legal ul li::before{content:"";position:absolute;left:2px;top:19px;width:6px;height:6px;border:1px solid var(--gold);transform:rotate(45deg)}
+.toc{background:#fff;border:1px solid var(--line);border-radius:3px;padding:28px 32px;margin:38px 0}
+.toc a{display:block;padding:7px 0;font-size:15px;color:var(--green);text-decoration:none}
+.toc a:hover{color:var(--gold)}
+.callout{border-left:2px solid var(--gold);background:rgba(201,168,76,.06);padding:26px 30px;margin:30px 0}
+.callout p{margin:0;font-size:16px}
+.callout p+p{margin-top:12px}
+
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="nav-logo">Jess Wakely</a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="blueprint.html">The Blueprint</a></li>
+      <li><a href="the-session.html">Book a Session</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" style="padding:72px 0 40px">
+  <div class="wrap hero-inner">
+    <p class="eyebrow">How I work</p>
+    <h1>Ethics &amp; important<br>information</h1>
+    <p class="lede">Everything here is written so you know exactly what you are saying yes to.</p>
+    <p class="updated">Last updated 27 December 2026</p>
+  </div>
+</header>
+
+<section class="fx-sec legal">
+  <div class="wrap narrow">
+
+    <div class="toc">
+      <a href="#ethics">My code of ethics</a>
+      <a href="#what-this-is">What this work is, and what it is not</a>
+      <a href="#before">Before you book</a>
+      <a href="#booking">Booking, payment and cancellations</a>
+      <a href="#materials">Recordings, guides and your own use of them</a>
+      <a href="#supplements">Supplements and affiliate links</a>
+      <a href="#data">Your information</a>
+      <a href="#concerns">If something goes wrong</a>
+    </div>
+
+    <h2 id="ethics">My code of ethics</h2>
+    <p>These are the commitments I hold myself to in every session.</p>
+
+    <h3>I work within what I am trained in</h3>
+    <p>I am a qualified holistic and spiritual life coach, an intuitive energy healer and a Reiki practitioner, and I am trained in EFT, pendulum dowsing and trauma-informed coaching. I work within those areas and I will tell you honestly when something sits outside them.</p>
+
+    <h3>What you tell me stays with me</h3>
+    <p>Everything you share is confidential. I will not repeat it, and I will not use your story, your words or your name anywhere without asking you first and getting a clear yes.</p>
+    <p>There are two situations where I may need to pass something on. If I believe you or someone else is at serious risk of harm, or if I am required to by law. Wherever possible I will talk to you before I do anything.</p>
+
+    <h3>You are in charge of your session</h3>
+    <p>Nothing happens without your agreement. You can pause, change direction, ask what I am doing, or stop entirely at any point, and you never have to explain why. Saying no to something costs you nothing with me.</p>
+
+    <h3>I will not tell you who you are</h3>
+    <p>I work intuitively, and I will share what I am shown. What I offer is an impression, never a verdict. You are the authority on your own life and your own body, and I will never present something I sense as a fact about you.</p>
+
+    <h3>I keep the relationship clean</h3>
+    <p>Our relationship is a professional one. I will not enter a personal, romantic or financial relationship with a client, and I will not use anything you share for my own benefit.</p>
+
+    <h3>I will not create dependence</h3>
+    <p>The aim is for you to need me less, not more. I will not pressure you into continuing, and I will say so plainly if I think you have got what you came for.</p>
+
+    <h3>Everyone is welcome</h3>
+    <p>I work with people of every background, body, belief, race, religion, sexuality and gender identity, and I will meet you with the same respect whoever you are.</p>
+
+    <h3>I will tell you when someone else is a better fit</h3>
+    <p>If what you need sits outside my scope, or if I think another practitioner or professional would serve you better, I will say so and help you find one.</p>
+
+    <h3>I keep learning</h3>
+    <p>I continue my own training, I do my own healing work, and I hold professional indemnity insurance for the work I offer.</p>
+
+    <h2 id="what-this-is" style="margin-top:64px">What this work is, and what it is not</h2>
+
+    <div class="callout">
+      <p><strong>This is complementary wellbeing support. It is not medical care, and it is not a substitute for it.</strong></p>
+      <p>I am not a doctor, nurse, psychiatrist, psychologist, dietitian or registered therapist. I do not diagnose conditions, I do not treat disease, and I do not prescribe, recommend changing or recommend stopping any medication or medical treatment.</p>
+    </div>
+
+    <p>Please keep seeing your GP and any other professionals involved in your care, and please keep taking anything you have been prescribed. If something I say ever seems to sit against medical advice you have been given, follow the medical advice and talk to the person who gave it to you.</p>
+
+    <h3>On outcomes</h3>
+    <p>I cannot promise you a particular result, and I would not trust anyone who did. People experience this work very differently. Some feel a clear shift in one session, for others it unfolds over weeks, and some notice very little. Anything described on this website, including anything a past client has said, is their own experience and not a prediction of yours.</p>
+
+    <h3>You stay responsible for your own choices</h3>
+    <p>What you do with a session is yours to decide. Any decision you make about your health, your relationships, your money or your life after we speak remains your own.</p>
+
+    <h3>This is not crisis support</h3>
+    <p>I am not an emergency or crisis service and I am not available between sessions for urgent support. If you are in crisis, or you are worried about your immediate safety, please contact your GP, call 111, call 999 in an emergency, or call the Samaritans free on 116 123, at any hour.</p>
+
+    <h2 id="before" style="margin-top:64px">Before you book</h2>
+
+    <h3>You need to be over 18</h3>
+    <p>I work with adults. I do sometimes work with children and young people alongside a parent or guardian, by separate arrangement, and never without their consent as well.</p>
+
+    <h3>Please tell me if any of these apply</h3>
+    <ul>
+      <li>You are pregnant</li>
+      <li>You are under the care of a mental health professional, or you have been recently</li>
+      <li>You have epilepsy or any condition affected by relaxation, visualisation or breathwork</li>
+      <li>You are taking medication that affects how alert or grounded you feel</li>
+      <li>You have a heart condition or any condition you have been told to take care with</li>
+    </ul>
+    <p>None of these means I cannot work with you. It means I will adjust how we work, and that matters.</p>
+
+    <h3>Things can surface</h3>
+    <p>This work goes underneath the thinking mind, and emotion, memory or physical sensation can come up during a session or in the days afterwards. That is normal, and I will talk you through what to expect. If you are currently in therapy, please do mention this work to your therapist so the two sit alongside each other well.</p>
+
+    <h2 id="booking" style="margin-top:64px">Booking, payment and cancellations</h2>
+
+    <h3>Sessions</h3>
+    <p>A single session is 90 minutes and takes place online. You will need a quiet space, a reliable connection and somewhere comfortable to sit or lie down.</p>
+
+    <h3>Payment</h3>
+    <p>Payment is taken in full at the time of booking, in pounds sterling, through PayPal. Your place is held once payment clears.</p>
+
+    <h3>Moving your session</h3>
+    <p>Move it as often as you need to, as long as you tell me before it starts. There is no notice period and no reason needed, and you never have to explain yourself to me.</p>
+    <p>I mean this. If the day arrives and you are not in a state to do this work, that is not a wasted session, it is good sense. You will get far more from ninety minutes when you are actually here, and so will I. Rescheduling because your body said no is exactly the kind of listening this whole thing is about.</p>
+    <p>All I ask is that you try to be respectful of my time, as I will for you, and give me as much notice as possible if you cannot make it. A one line message is plenty.</p>
+
+    <h3>If you would rather have your money back</h3>
+    <p>Up to 48 hours before your session, a full refund, no questions asked.</p>
+    <p>Inside 48 hours I cannot fill the slot again, so from that point it becomes a move rather than a refund. You can still have the session, just on another day.</p>
+
+    <h3>And I hold myself to the same</h3>
+    <p>I travel, I have children, and some days my own body says no. If I ever need to move your session you will get the choice of another time or a full refund, whichever you would rather have, and I will tell you as early as I possibly can.</p>
+
+    <h3>The Blueprint and other digital products</h3>
+    <p>These are delivered the moment you buy them, so they are non refundable. If something will not download or does not work, email me and I will put it right.</p>
+    <p>Once a session has taken place it is not refundable, because the time and the work have been given.</p>
+    <p>None of this affects your statutory rights under UK consumer law.</p>
+
+
+    <h2 id="materials" style="margin-top:64px">Recordings, guides and your own use of them</h2>
+    <p>Everything I create stays mine. The Blueprint, the healings, the affirmations, the subliminals, the EFT recordings and everything written on this website are my own work and are protected by copyright.</p>
+    <p>When you buy something, you are buying it for your own personal use. Please do not share, resell, copy, upload or pass on the files or the links, and please do not use any of it in your own practice or teaching.</p>
+    <p>Sessions are not recorded unless we agree beforehand that they will be, and either of us can ask for that.</p>
+
+    <h2 id="supplements" style="margin-top:64px">Supplements and affiliate links</h2>
+    <p>I am a Cytoplan practitioner and I work with Alpha01, and I share discount codes for both. I earn commission when someone orders through my practitioner code or my link, so parts of my guide and my website count as advertising and I want that to be clear rather than buried.</p>
+    <p>I only recommend what I take myself. I am not a nutritionist or a dietitian, and nothing I suggest is a prescription. Please check with your GP or pharmacist before starting any supplement, especially if you are pregnant, breastfeeding, taking medication or managing a health condition.</p>
+
+    <h2 id="data" style="margin-top:64px">Your information</h2>
+    <p>I collect only what I need to work with you well: your name, your email, and whatever you choose to tell me when you book. I keep it securely, I use it to deliver what you have paid for and to send emails you have asked for, and I never sell it or pass it to anyone for their own marketing.</p>
+    <p>Session notes are kept securely and for no longer than I need them. You can ask me at any time what I hold about you, ask me to correct it, or ask me to delete it, and you can unsubscribe from my emails with one click in any email I send.</p>
+    <p>I process your information under UK data protection law. If you want to know more, or you want something removed, email me and I will deal with it.</p>
+
+    <h2 id="concerns" style="margin-top:64px">If something goes wrong</h2>
+    <p>If anything about our work together does not sit right with you, please tell me. Email me directly and I will reply within five working days, and I will take it seriously. I would far rather hear it than not.</p>
+
+    <div class="callout" style="margin-top:46px">
+      <p>By booking a session or buying a product, you are confirming that you have read this page, that you are over 18, and that you understand this work is complementary support rather than medical care.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-logo">Jess Wakely</div>
+    <div class="f-mid">Healing &middot; Coaching &middot; Mentorship &#10022;</div>
+    <div class="f-right">
+      <a href="index.html">Home</a>
+      <a href="blueprint.html">Blueprint</a>
+      <a href="the-session.html">Book</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
