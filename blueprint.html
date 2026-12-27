@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Inner Fire Blueprint | Jess Wakely</title>
+<meta name="description" content="Everything I learned clearing my own static, in one place. And when you're ready, ninety minutes where you don't do it alone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f8f8f5;
+  --cream-dark:#f1f0ea;
+  --ink:#2e2e2c;
+  --ink-mid:#55554f;
+  --ink-soft:#7a7a72;
+  --gold:#c9a84c;
+  --gold-pale:#e8dcb8;
+  --green:#3d6b45;
+  --green-deep:#2b4c31;
+  --line:rgba(46,46,44,.12);
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans);
+  background:var(--cream);
+  color:var(--ink);
+  font-size:17px;
+  line-height:1.75;
+  font-weight:300;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 28px}
+.narrow{max-width:660px;margin:0 auto}
+
+/* ---------- nav ---------- */
+nav{
+  position:sticky;top:0;z-index:60;
+  background:rgba(248,248,245,.92);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav-logo{
+  font-family:var(--serif);font-size:19px;font-weight:400;
+  letter-spacing:.22em;text-transform:uppercase;
+  color:var(--ink);text-decoration:none;
+}
+.nav-links{list-style:none;display:flex;align-items:center;gap:34px}
+.nav-links a{
+  font-size:10.5px;letter-spacing:.21em;text-transform:uppercase;
+  font-weight:500;color:var(--ink-mid);text-decoration:none;
+  transition:color .25s;
+}
+.nav-links a:hover{color:var(--gold)}
+.nav-toggle{display:none;background:none;border:0;cursor:pointer;padding:8px;flex-direction:column;gap:5px}
+.nav-toggle span{display:block;width:22px;height:1.4px;background:var(--ink)}
+
+/* ---------- buttons ---------- */
+.btn{
+  display:inline-block;
+  font-family:var(--sans);
+  font-size:10.5px;font-weight:500;
+  letter-spacing:.22em;text-transform:uppercase;
+  color:#fff!important;background:var(--green);
+  padding:16px 44px;border-radius:100px;
+  text-decoration:none;border:0;cursor:pointer;
+  transition:background .3s,transform .3s;
+}
+.btn:hover{background:var(--green-deep);transform:translateY(-1px)}
+.btn-quiet{
+  background:transparent;color:var(--green)!important;
+  border:1px solid rgba(61,107,69,.35);
+}
+.btn-quiet:hover{background:rgba(61,107,69,.06);color:var(--green-deep)!important}
+.btn-gold{background:var(--gold)}
+.btn-gold:hover{background:#b8963c}
+
+/* ---------- type ---------- */
+.eyebrow{
+  font-size:10px;letter-spacing:.28em;text-transform:uppercase;
+  font-weight:500;color:var(--gold);
+}
+h1{
+  font-family:var(--serif);font-weight:300;
+  font-size:clamp(2.5rem,6.2vw,3.9rem);
+  line-height:1.1;letter-spacing:-.005em;
+}
+h2{
+  font-family:var(--serif);font-weight:300;
+  font-size:clamp(1.9rem,4.2vw,2.7rem);
+  line-height:1.2;
+}
+h3{
+  font-family:var(--serif);font-weight:400;
+  font-size:1.5rem;line-height:1.3;
+}
+.lede{
+  font-family:var(--serif);
+  font-size:clamp(1.25rem,2.6vw,1.6rem);
+  line-height:1.5;font-weight:300;color:var(--ink-mid);
+  font-style:italic;
+}
+p+p{margin-top:1.3em}
+.soft{color:var(--ink-mid)}
+em{font-style:italic}
+strong{font-weight:500;color:var(--ink)}
+
+/* ---------- sections ---------- */
+.fx-sec{padding:92px 0}
+.fx-sec.tight{padding:64px 0}
+.tinted{background:var(--cream-dark)}
+.rule{
+  width:46px;height:1px;background:var(--gold);
+  margin:34px auto;opacity:.6;
+}
+.rule.left{margin-left:0}
+
+/* ---------- hero ---------- */
+.hero{padding:100px 0 78px;text-align:center;position:relative;overflow:hidden}
+.hero .glyph{
+  position:absolute;top:-70px;left:50%;transform:translateX(-50%);
+  width:420px;height:420px;opacity:.13;pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2}
+.hero h1{margin:22px 0 26px}
+.hero .lede{max-width:580px;margin:0 auto}
+.hero-meta{
+  margin-top:36px;font-size:10.5px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--ink-soft);font-weight:500;
+}
+
+/* ---------- recognition ---------- */
+.recog p{font-size:18px}
+.recog .pull{
+  font-family:var(--serif);font-style:italic;
+  font-size:clamp(1.4rem,3vw,1.85rem);
+  line-height:1.45;color:var(--green-deep);
+  text-align:center;margin:48px 0;
+}
+
+/* ---------- inside list ---------- */
+.inside{list-style:none;margin-top:30px}
+.inside li{
+  padding:17px 0 17px 32px;position:relative;
+  border-bottom:1px solid var(--line);
+  font-size:16.5px;color:var(--ink-mid);
+}
+.inside li:last-child{border-bottom:0}
+.inside li::before{
+  content:"";position:absolute;left:4px;top:28px;
+  width:7px;height:7px;border:1px solid var(--gold);
+  transform:rotate(45deg);
+}
+
+/* ---------- the two ways ---------- */
+.ways{
+  display:grid;grid-template-columns:1fr 1.12fr;
+  gap:26px;align-items:start;margin-top:52px;
+}
+.card{
+  background:#fff;border:1px solid var(--line);
+  border-radius:3px;padding:42px 36px;
+  display:flex;flex-direction:column;height:100%;
+}
+.card.feature{
+  background:var(--green-deep);border-color:var(--green-deep);
+  color:var(--cream);position:relative;
+}
+.card.feature h3,.card.feature .price{color:var(--cream)}
+.card.feature .card-sub,.card.feature .card-list li{color:rgba(248,248,245,.78)}
+.card.feature .card-list li{border-bottom-color:rgba(248,248,245,.14)}
+.card.feature .card-list li::before{border-color:var(--gold-pale)}
+.card.feature .eyebrow{color:var(--gold-pale)}
+.badge{
+  position:absolute;top:-12px;left:36px;
+  background:var(--gold);color:#fff;
+  font-size:9px;letter-spacing:.24em;text-transform:uppercase;
+  font-weight:600;padding:6px 16px;border-radius:100px;
+}
+.card h3{margin:14px 0 8px}
+.card-sub{font-size:15.5px;color:var(--ink-soft);line-height:1.6}
+.card-list{list-style:none;margin:26px 0 30px}
+.card-list li{
+  font-size:15px;padding:12px 0 12px 26px;position:relative;
+  border-bottom:1px solid var(--line);color:var(--ink-mid);
+}
+.card-list li:last-child{border-bottom:0}
+.card-list li::before{
+  content:"";position:absolute;left:2px;top:21px;
+  width:6px;height:6px;border:1px solid var(--gold);transform:rotate(45deg);
+}
+.price{
+  font-family:var(--serif);font-size:2.9rem;font-weight:300;
+  line-height:1;margin-top:auto;
+}
+.price-note{
+  font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ink-soft);font-weight:500;margin:10px 0 24px;
+}
+.card.feature .price-note{color:rgba(248,248,245,.6)}
+.card .btn{align-self:flex-start}
+
+.maths{
+  margin-top:48px;padding:34px 36px;
+  border-left:2px solid var(--gold);
+  background:rgba(201,168,76,.06);
+}
+.maths p{font-size:16.5px;color:var(--ink-mid)}
+.maths p:first-child{margin-top:0}
+
+/* ---------- session steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:50px}
+.step-num{
+  font-family:var(--serif);font-size:2.4rem;font-weight:300;
+  color:var(--gold);line-height:1;
+}
+.step h3{margin:14px 0 10px;font-size:1.3rem}
+.step p{font-size:15.5px;color:var(--ink-mid);line-height:1.7}
+
+/* ---------- testimonials ---------- */
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;margin-top:48px}
+.quote{
+  background:#fff;border:1px solid var(--line);
+  padding:34px 32px;border-radius:3px;
+}
+.quote p{
+  font-family:var(--serif);font-style:italic;
+  font-size:1.18rem;line-height:1.55;color:var(--ink);
+}
+.quote cite{
+  display:block;margin-top:20px;font-style:normal;
+  font-size:10px;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--gold);font-weight:600;
+}
+
+/* ---------- permission ---------- */
+.permission{text-align:center}
+.permission ul{list-style:none;margin:40px auto 0;max-width:560px}
+.permission li{
+  font-family:var(--serif);font-size:1.3rem;font-weight:300;
+  color:var(--ink-mid);padding:15px 0;border-bottom:1px solid var(--line);
+}
+.permission li:last-child{border-bottom:0}
+
+/* ---------- close ---------- */
+.close{text-align:center;background:var(--cream-dark)}
+.close .lede{max-width:540px;margin:26px auto 0}
+.close-actions{
+  margin-top:44px;display:flex;gap:16px;
+  justify-content:center;flex-wrap:wrap;
+}
+.sig{
+  font-family:var(--serif);font-style:italic;
+  font-size:1.5rem;color:var(--green-deep);margin-top:46px;
+}
+
+/* ---------- footer ---------- */
+footer{
+  border-top:1px solid var(--line);padding:46px 0;
+  background:var(--cream);
+}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
+.f-logo{
+  font-family:var(--serif);font-size:16px;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--ink);
+}
+.f-mid{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft);font-weight:500}
+.f-right{display:flex;gap:28px}
+.f-right a{
+  font-size:10px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--ink-mid);text-decoration:none;font-weight:500;
+}
+.f-right a:hover{color:var(--gold)}
+
+
+/* ---------- meet jess ---------- */
+.me{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:center}
+.me-photo{position:relative}
+.me-photo img{width:100%;height:auto;display:block;border-radius:3px;aspect-ratio:700/933;object-fit:cover;background:var(--cream-dark)}
+.me-photo::after{
+  content:"";position:absolute;inset:14px -14px -14px 14px;
+  border:1px solid var(--gold);opacity:.4;z-index:-1;border-radius:3px;
+}
+.me p{font-size:17px}
+.me .sig-name{
+  font-family:var(--serif);font-style:italic;font-size:1.35rem;
+  color:var(--green-deep);margin-top:22px;
+}
+
+/* ---------- what happens next ---------- */
+.next{counter-reset:nx;list-style:none;margin-top:44px}
+.next li{
+  position:relative;padding:0 0 30px 62px;
+  border-left:1px solid var(--line);margin-left:16px;
+}
+.next li:last-child{border-left-color:transparent;padding-bottom:0}
+.next li::before{
+  counter-increment:nx;content:counter(nx);
+  position:absolute;left:-17px;top:-2px;
+  width:34px;height:34px;border-radius:50%;
+  background:var(--cream);border:1px solid var(--gold);
+  color:var(--gold);font-family:var(--serif);font-size:16px;
+  display:flex;align-items:center;justify-content:center;
+}
+.next h3{font-size:1.25rem;margin-bottom:6px}
+.next p{font-size:16px;color:var(--ink-mid)}
+
+/* ---------- videos ---------- */
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px}
+.vid{background:#fff;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.vid video{width:100%;display:block;background:#1a1a18;aspect-ratio:16/9;object-fit:cover}
+.vid-cap{padding:18px 22px}
+.vid-cap strong{
+  display:block;font-family:var(--serif);font-size:1.3rem;
+  font-weight:400;color:var(--ink);
+}
+.vid-cap span{
+  font-size:10px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--ink-soft);font-weight:500;
+}
+
+/* ---------- responsive ---------- */
+@media(max-width:860px){
+  .wrap{padding:0 22px}
+  h1{font-size:clamp(2.05rem,8.4vw,2.9rem)}
+  h2{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+  .me-photo::after{inset:10px -8px -8px 10px}
+  .next li{padding-left:50px;margin-left:14px}
+  .next li::before{width:30px;height:30px;left:-15px}
+  .lede{font-size:clamp(1.15rem,4.6vw,1.45rem)}
+  .quote p{font-size:1.08rem}
+  .permission li{font-size:1.15rem}
+  .price{font-size:2.5rem}
+  .btn{padding:15px 32px;letter-spacing:.18em}
+  .close-actions .btn{width:100%;text-align:center}
+  .badge{left:24px}
+  .legal .toc{padding:22px 20px}
+  footer .wrap{flex-direction:column;align-items:flex-start;gap:16px}
+  .f-right{flex-wrap:wrap;gap:18px}
+
+  .nav-toggle{display:flex}
+  .nav-links{
+    display:none;position:absolute;top:74px;left:0;right:0;
+    flex-direction:column;gap:0;background:var(--cream);
+    border-bottom:1px solid var(--line);padding:14px 0 24px;
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{width:100%;text-align:center;padding:13px 0}
+  .ways,.steps,.quotes,.videos{grid-template-columns:1fr}
+  .me{grid-template-columns:1fr;gap:34px}
+  .me-photo{max-width:320px;margin:0 auto}
+  .fx-sec{padding:68px 0}
+  .hero{padding:72px 0 58px}
+  .hero .glyph{width:300px;height:300px;top:-40px}
+  .card{padding:36px 28px}
+  .maths{padding:28px 24px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="nav-logo">Jess Wakely</a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="blueprint.html">The Blueprint</a></li>
+      <li><a href="index.html#return-to-the-light">Free Recording</a></li>
+      <li><a href="membership.html">Membership</a></li>
+      <li><a href="#the-two-ways" class="btn">Begin</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <svg class="glyph" viewBox="0 0 200 200" fill="none" stroke="#c9a84c" stroke-width="0.5" aria-hidden="true">
+    <circle cx="100" cy="100" r="58"/>
+    <circle cx="100" cy="70" r="58"/>
+    <circle cx="100" cy="130" r="58"/>
+    <circle cx="74" cy="85" r="58"/>
+    <circle cx="126" cy="85" r="58"/>
+    <circle cx="74" cy="115" r="58"/>
+    <circle cx="126" cy="115" r="58"/>
+  </svg>
+  <div class="wrap hero-inner">
+    <p class="eyebrow">The Inner Fire Blueprint</p>
+    <h1>You were never<br>a problem to fix.</h1>
+    <p class="lede">You were just picking up a signal no one else could hear.</p>
+    <p class="hero-meta">Instant access</p>
+  </div>
+</header>
+
+<!-- ============ RECOGNITION ============ -->
+<section class="fx-sec recog">
+  <div class="wrap narrow">
+    <p>If you're tired in a way sleep doesn't touch, if every test comes back "normal" while your gut, your energy and your focus tell a different story, this is the guide I wish someone had handed me.</p>
+
+    <p>The exhaustion that doesn't make sense. The symptoms nobody could explain. The brain fog. The feeling of being misunderstood by every system you've ever tried to fit into.</p>
+
+    <p>And underneath all of it, the quiet sense that there has to be more to this... and that you're somehow meant to be part of it.</p>
+
+    <p>Everything I learned clearing my own static is in one place. The gut, the energy, the inner work, and a simple step by step protocol you take at your own pace.</p>
+
+    <p>No overwhelm. No fifteen things to start tomorrow.</p>
+  </div>
+</section>
+
+<!-- ============ WHAT'S INSIDE ============ -->
+<section class="fx-sec tight tinted">
+  <div class="wrap narrow">
+    <p class="eyebrow">What's inside</p>
+    <h2 style="margin-top:14px">Everything you can do on your own.</h2>
+    <ul class="inside">
+      <li>The full Inner Fire Blueprint</li>
+      <li>The Inner Child Healing</li>
+      <li>The Healing Temple Clearing</li>
+      <li>The Inner Fire Affirmations</li>
+      <li>The Inner Fire Subliminal</li>
+      <li>Four EFT Tapping sessions</li>
+    </ul>
+    <p class="soft" style="margin-top:28px;font-size:15.5px">You'll get the guide and all the recordings straight after checkout.</p>
+  </div>
+</section>
+
+<!-- ============ THE BRIDGE ============ -->
+<section class="fx-sec">
+  <div class="wrap narrow">
+    <h2>And you've read the books, haven't you.</h2>
+    <div class="rule left"></div>
+
+    <p>You've done the mindset work. You've listened to the podcasts, saved the posts, signed up to the free sessions, bought the odd programme. Every one of them helped a little.</p>
+
+    <p>And you still wake up carrying something you can't quite put into words.</p>
+
+    <p>That isn't because you didn't try hard enough, or because you're the one person this doesn't work for. It's because what you're carrying was never stored in your thinking mind.</p>
+
+    <p>It's held in your body. And it's held in the part of you who was small when it happened.</p>
+
+    <p>Reading was never going to reach that. Reading is where the understanding comes in... but the shift happens somewhere further down, and that part usually needs someone sitting with you while it moves.</p>
+
+    <p><strong>So there are two ways into this work. One you walk on your own. One you don't.</strong></p>
+  </div>
+</section>
+
+<!-- ============ MEET JESS ============ -->
+<section class="fx-sec tight">
+  <div class="wrap">
+    <div class="me">
+      <div class="me-photo">
+        <img src="jess-hero.jpg" alt="Jess Wakely, healer and coach" loading="lazy">
+      </div>
+      <div>
+        <p class="eyebrow">Before you choose</p>
+        <h2 style="margin:14px 0 20px">This is who you'd be sitting with.</h2>
+        <p>I spent my whole adult life searching for the answer. The physical symptoms nobody could explain. The exhaustion no doctor could account for. The sense of being fundamentally different from everyone around me, and never being able to say why.</p>
+        <p>I did years of self development before I understood why it wasn't enough. No amount of mindset work could reach what my body was still holding.</p>
+        <p>Going deeper is what finally changed everything. Today my family and I travel the world. This is what healing actually looks like.</p>
+        <p class="sig-name">Jess x</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE TWO WAYS ============ -->
+<section class="fx-sec tinted" id="the-two-ways">
+  <div class="wrap">
+    <div class="narrow" style="text-align:center">
+      <p class="eyebrow">Choose your way in</p>
+      <h2 style="margin-top:14px">Where are you, right now?</h2>
+    </div>
+
+    <div class="ways">
+
+      <!-- Option one -->
+      <div class="card">
+        <p class="eyebrow">Option one</p>
+        <h3>The Blueprint</h3>
+        <p class="card-sub">For when you want to walk this yourself first, in your own time, with nobody watching.</p>
+        <ul class="card-list">
+          <li>The full Inner Fire Blueprint</li>
+          <li>The Inner Child Healing</li>
+          <li>The Healing Temple Clearing</li>
+          <li>The Affirmations and the Subliminal</li>
+          <li>Four EFT Tapping sessions</li>
+          <li>Yours to keep</li>
+        </ul>
+        <div class="price">&pound;37</div>
+        <p class="price-note">One payment</p>
+        <a href="https://www.paypal.com/ncp/payment/ATR29QR47HP9Y" class="btn btn-quiet">Get the Blueprint</a>
+      </div>
+
+      <!-- Option two -->
+      <div class="card feature">
+        <p class="eyebrow">Option two</p>
+        <h3>The Blueprint + your session</h3>
+        <p class="card-sub">For when you already know that reading was never the missing piece.</p>
+        <ul class="card-list">
+          <li>Everything in the Blueprint, all of it</li>
+          <li>Healing the Inner Fire: 90 minutes, just the two of us, online</li>
+          <li>Inner child work to find where the pattern began</li>
+          <li>Intuitive energy healing to clear what your body has been holding</li>
+          <li>One simple thing to work on when we're done</li>
+          <li>Your &pound;111 comes off whatever you move into next</li>
+        </ul>
+        <div class="price">&pound;111</div>
+        <p class="price-note">One payment &middot; The guide comes with it</p>
+        <a href="https://www.paypal.com/ncp/payment/PGW8NZQFXLD5N" class="btn btn-gold">Begin here</a>
+      </div>
+
+    </div>
+
+    <div class="maths narrow" style="margin-left:auto;margin-right:auto">
+      <p>The session on its own is &pound;111. Here, the guide simply comes with it.</p>
+      <p>And the &pound;111 is never a wasted step. If you choose to go deeper with me afterwards, it comes straight off whatever you move into next.</p>
+      <p><strong>So the real question was never about the money. It's whether you want to start this on your own... or not.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHAT HAPPENS NEXT ============ -->
+<section class="fx-sec">
+  <div class="wrap narrow">
+    <p class="eyebrow">No wondering</p>
+    <h2 style="margin-top:14px">What happens the moment you book.</h2>
+    <div class="rule left"></div>
+    <p>You've bought things before that went quiet after checkout. This one doesn't.</p>
+
+    <ol class="next">
+      <li>
+        <h3>Everything lands straight away</h3>
+        <p>The moment you pay, you're taken to a page with the full Blueprint and every recording on it, ready to listen to. No waiting for me to wake up.</p>
+      </li>
+      <li>
+        <h3>You pick your own time</h3>
+        <p>On that same page there's a link to my calendar. You choose a slot that suits you, shown in your own time zone, so there's nothing to work out. It's yours the second you click.</p>
+      </li>
+      <li>
+        <h3>You answer a few questions as you book</h3>
+        <p>A few short questions, right there in the booking. What you'd like to work on, what you've already tried, and anything your body is doing that nobody has explained. I read every word before we speak.</p>
+      </li>
+      <li>
+        <h3>We meet</h3>
+        <p>90 minutes, online, wherever you are. You don't need to prepare anything. I'll already know where we're starting.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ WHAT A SESSION LOOKS LIKE ============ -->
+<section class="fx-sec">
+  <div class="wrap">
+    <div class="narrow">
+      <p class="eyebrow">Healing the Inner Fire</p>
+      <h2 style="margin-top:14px">What a session actually looks like.</h2>
+      <div class="rule left"></div>
+      <p>If you've never done anything like this, let me take the mystery out of it. We meet online for 90 minutes, somewhere you can be comfortable and undisturbed, and we begin.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">I</div>
+        <h3>We find where it began</h3>
+        <p>We start with inner child work, going back to the moment the pattern first set in, so we can reach the part of you who is still holding it.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">II</div>
+        <h3>We clear what's being held</h3>
+        <p>Then I move into intuitive energy healing to clear what your body has been carrying. The old conditioning, the emotions, the attachments.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">III</div>
+        <h3>Every session is different</h3>
+        <p>I work intuitively throughout, with your guides and your higher self, and they show me where we need to go and what is ready to be released. No two sessions ever look the same. Yours goes exactly where you need it to.</p>
+      </div>
+    </div>
+
+    <div class="narrow" style="margin-top:54px">
+      <p>You'll leave feeling lighter and clearer, knowing the root of what you've been carrying and where it first came from... and with a much clearer sense of what your healing needs next.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="fx-sec tinted">
+  <div class="wrap">
+    <div class="narrow" style="text-align:center">
+      <p class="eyebrow">In their own words</p>
+      <h2 style="margin-top:14px">Two women who were where you are.</h2>
+    </div>
+    <div class="videos">
+      <div class="vid">
+        <video controls preload="metadata" playsinline src="testimonial-1.mp4"></video>
+        <div class="vid-cap"><strong>Mel</strong><span>Her story &middot; 2:44</span></div>
+      </div>
+      <div class="vid">
+        <video controls preload="metadata" playsinline src="testimonial-2.mp4"></video>
+        <div class="vid-cap"><strong>Nia</strong><span>Her story &middot; 2:11</span></div>
+      </div>
+    </div>
+    <div class="quotes">
+      <div class="quote">
+        <p>"I met with Jess and had a life changing experience. I walked in crying and upset about life, and left with a smile and a spring in my step."</p>
+        <cite>Kate</cite>
+      </div>
+      <div class="quote">
+        <p>"Amazing session with Jess, which left me feeling so much calmer, lighter and clearer headed."</p>
+        <cite>Jo</cite>
+      </div>
+      <div class="quote">
+        <p>"I felt understood and able to completely open up."</p>
+        <cite>Julie</cite>
+      </div>
+      <div class="quote">
+        <p>"Her work doesn't just scratch the surface. It goes much deeper than positive self talk."</p>
+        <cite>Rob</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PERMISSION ============ -->
+<section class="fx-sec permission">
+  <div class="wrap narrow">
+    <h2>Before you decide, four things.</h2>
+    <ul>
+      <li>You don't have to perform, prepare, or know what you're doing.</li>
+      <li>You are not too much for this work. What you've been carrying quietly is exactly what we're here for.</li>
+      <li>You leave with one simple thing to work on. Not fifteen.</li>
+      <li>And if it brings something up, you're not doing it alone. That's the whole point of me being there.</li>
+    </ul>
+    <div class="rule"></div>
+    <p class="soft">You only have to show up and be willing.</p>
+  </div>
+</section>
+
+<!-- ============ CLOSE ============ -->
+<section class="fx-sec close">
+  <div class="wrap narrow">
+    <h2>There's no countdown on this page.</h2>
+    <p class="lede">Nothing expires at midnight, and nothing here is going anywhere.</p>
+    <p style="margin-top:30px">When it's your time, you already know, because you're still here reading... and something in you has been leaning towards this the whole way down.</p>
+    <p>If that's today, I'm here.</p>
+    <div class="close-actions">
+      <a href="https://www.paypal.com/ncp/payment/PGW8NZQFXLD5N" class="btn btn-gold">The Blueprint + your session &middot; &pound;111</a>
+      <a href="https://www.paypal.com/ncp/payment/ATR29QR47HP9Y" class="btn btn-quiet">Just the Blueprint &middot; &pound;37</a>
+    </div>
+    <p class="sig">Jess x</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-logo">Jess Wakely</div>
+    <div class="f-mid">Healing &middot; Coaching &middot; Mentorship &#10022;</div>
+    <div class="f-right">
+      <a href="index.html">Home</a>
+      <a href="blueprint.html">Blueprint</a>
+      <a href="ethics-and-terms.html">Ethics</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
