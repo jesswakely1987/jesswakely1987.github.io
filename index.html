@@ -835,7 +835,7 @@ footer{background:#2F4A35;padding:56px 80px;display:grid;grid-template-columns:1
     <ul class="nav-links" id="navLinks">
     <li><a href="#">Home</a></li>
     <li><a href="#packages">Work With Me</a></li>
-    <li><a href="#return-to-the-light">Free Recording</a></li>
+    <li><a href="#return-to-the-light">Free Healing Session</a></li>
     <li><a href="membership.html">Membership</a></li>
     <li><a href="#" onclick="openStory();return false;">About</a></li>
     <li><span class="btn" onclick="openM('healing')" style="cursor:pointer;">Book Now</span></li>
@@ -937,7 +937,7 @@ Nothing is wrong with you. You have been working on your mind, while your body w
   </svg>
 
   <div class="rtl-inner">
-    <p class="ey">A free recording</p>
+    <p class="ey">A free healing session</p>
     <h2 class="rtl-title">Return to <em>the Light</em></h2>
     <p class="rtl-when">90 minutes &#183; Online &#183; Watch any time</p>
 
@@ -1119,7 +1119,7 @@ And some of it worked. But the meltdowns still come from nowhere. The tiredness 
     <div class="session-steps">
       <div>
         <p class="ey" style="color:var(--gold);">Before we meet</p>
-        <p style="color:var(--mid);">You fill in a short form so I know what you are carrying before you arrive. No warm up, no explaining yourself for twenty minutes. We start working the moment we start.</p>
+        <p style="color:var(--mid);">You fill in a short form so I know what you are carrying before you arrive. This means we can go deeper during our session.</p>
       </div>
       <div>
         <p class="ey" style="color:var(--gold);">We find where it began</p>
@@ -1173,10 +1173,16 @@ And some of it worked. But the meltdowns still come from nowhere. The tiredness 
     <p class="ey">In my own words</p>
     <h2 class="gallery-heading">The journey that<br/><em>changed everything</em></h2>
     <p class="story-p">
-      For years I was the woman with the folder. Blood tests. Allergy tests. Gut tests. A cough nobody could explain and a throat that never felt right. Foods I had eaten my whole life suddenly turning on me. A gut that decided how my week was going to go. Every bug going, I caught. Hormones all over the place. And underneath all of it, an exhaustion that sleep never touched, and a fog that had me watching my own life through glass. Everything came back normal, which is its own particular kind of lonely... because when the tests keep saying nothing is wrong, you slowly start to accept that the problem must be you.
+      For years I was in and out of the doctor’s, searching for an answer. Blood tests. Allergy tests. Gut tests. A cough nobody could explain and a throat that never felt right. Diagnosed with early menopause. Every bug going, I caught. Hormones all over the place. And underneath all of it, an exhaustion that sleep never touched, and a fog that had me watching my own life through glass. Everything came back normal, which left me with nowhere to go... because when the tests keep saying nothing is wrong, you slowly start to accept that the problem must be you.
+    </p>
+    <p class="story-p">
+      I did years of self development before I understood why it wasn't enough. No amount of mindset work could reach what my body was still holding. Going deeper is what finally changed everything.
+    </p>
+    <p class="story-p">
+      Now I am living the life that was on my vision board. Travelling and worldschooling my boys, time is my own, and we are living our life as we chose, not how we are told we should... because I released all of the fears, beliefs and programming that was keeping me stuck in the very system that kept me exhausted, overwhelmed and constantly ruminating over the past.
     </p>
     <p class="story-p story-p-last">
-      I did years of self development before I understood why it wasn't enough. No amount of mindset work could reach what my body was still holding. Going deeper is what finally changed everything. Today my family and I travel the world. This is what healing actually looks like.
+      Most of all, I am no longer a prisoner in my own mind... that is true freedom.
     </p>
     <span class="lnk" onclick="openStory()" style="cursor:pointer;">Read Jess's full story</span>
   </div>
@@ -1637,6 +1643,24 @@ if(toggle && navLinks){
     n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
     (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
     ml('account', '2580055');
+
+    /* Relabel the MailerLite submit buttons once the forms render */
+    (function(){
+      var LABELS = { 'QmiDq0': 'Send me the recording', 'TJ5cxG': 'Send me the guide' };
+      function relabel(){
+        document.querySelectorAll('.ml-embedded[data-form]').forEach(function(box){
+          var label = LABELS[box.getAttribute('data-form')];
+          if(!label) return;
+          box.querySelectorAll('.ml-form-embedSubmit button.primary, button.primary').forEach(function(btn){
+            if(btn.textContent.trim() !== label) btn.textContent = label;
+          });
+        });
+      }
+      relabel();
+      new MutationObserver(relabel).observe(document.body, {childList:true, subtree:true});
+      document.addEventListener('DOMContentLoaded', relabel);
+      window.addEventListener('load', relabel);
+    })();
 </script>
 <!-- End MailerLite Universal -->
 </body>
